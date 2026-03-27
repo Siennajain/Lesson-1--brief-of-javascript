@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button onclick="time()">🕰️</button>
+    <p id="Hi"></p>
+    <p id="hours"></p>
+    <script>
+         function time(){
+            var hrs = new Date().getHours()
+            var hi;
+            if (hrs<10){
+              hi= "good morning"
+            }
+            else if(hrs<16){
+                hi = "good afternoon"
+            }
+            else if(hrs<22){
+                hi = "good evening"
+            }
+            else{
+                hi = "good night"
+            }
+            document.getElementById("Hi").innerHTML= hi
+            document.getElementById("hours").innerHTML = "hours is "+hrs
+         }
+         
+    </script>
+</body>
+</html>
